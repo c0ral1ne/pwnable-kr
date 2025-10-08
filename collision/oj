@@ -1,0 +1,1031 @@
+
+col:     file format elf32-i386
+
+
+Disassembly of section .interp:
+
+00000194 <.interp>:
+ 194:	2f                   	das
+ 195:	6c                   	insb   (%dx),%es:(%edi)
+ 196:	69 62 2f 6c 64 2d 6c 	imul   $0x6c2d646c,0x2f(%edx),%esp
+ 19d:	69 6e 75 78 2e 73 6f 	imul   $0x6f732e78,0x75(%esi),%ebp
+ 1a4:	2e 32 00             	xor    %cs:(%eax),%al
+
+Disassembly of section .note.gnu.build-id:
+
+000001a8 <.note.gnu.build-id>:
+ 1a8:	04 00                	add    $0x0,%al
+ 1aa:	00 00                	add    %al,(%eax)
+ 1ac:	14 00                	adc    $0x0,%al
+ 1ae:	00 00                	add    %al,(%eax)
+ 1b0:	03 00                	add    (%eax),%eax
+ 1b2:	00 00                	add    %al,(%eax)
+ 1b4:	47                   	inc    %edi
+ 1b5:	4e                   	dec    %esi
+ 1b6:	55                   	push   %ebp
+ 1b7:	00 48 d8             	add    %cl,-0x28(%eax)
+ 1ba:	3f                   	aas
+ 1bb:	05 5c 56 d1 2d       	add    $0x2dd1565c,%eax
+ 1c0:	c4 76 2d             	les    0x2d(%esi),%esi
+ 1c3:	b5 39                	mov    $0x39,%ch
+ 1c5:	bf 88 40 e5 b4       	mov    $0xb4e54088,%edi
+ 1ca:	f6                   	.byte 0xf6
+ 1cb:	cc                   	int3
+
+Disassembly of section .note.ABI-tag:
+
+000001cc <__abi_tag>:
+ 1cc:	04 00                	add    $0x0,%al
+ 1ce:	00 00                	add    %al,(%eax)
+ 1d0:	10 00                	adc    %al,(%eax)
+ 1d2:	00 00                	add    %al,(%eax)
+ 1d4:	01 00                	add    %eax,(%eax)
+ 1d6:	00 00                	add    %al,(%eax)
+ 1d8:	47                   	inc    %edi
+ 1d9:	4e                   	dec    %esi
+ 1da:	55                   	push   %ebp
+ 1db:	00 00                	add    %al,(%eax)
+ 1dd:	00 00                	add    %al,(%eax)
+ 1df:	00 03                	add    %al,(%ebx)
+ 1e1:	00 00                	add    %al,(%eax)
+ 1e3:	00 02                	add    %al,(%edx)
+ 1e5:	00 00                	add    %al,(%eax)
+ 1e7:	00 00                	add    %al,(%eax)
+ 1e9:	00 00                	add    %al,(%eax)
+	...
+
+Disassembly of section .gnu.hash:
+
+000001ec <.gnu.hash>:
+ 1ec:	02 00                	add    (%eax),%al
+ 1ee:	00 00                	add    %al,(%eax)
+ 1f0:	0c 00                	or     $0x0,%al
+ 1f2:	00 00                	add    %al,(%eax)
+ 1f4:	01 00                	add    %eax,(%eax)
+ 1f6:	00 00                	add    %al,(%eax)
+ 1f8:	05 00 00 00 00       	add    $0x0,%eax
+ 1fd:	20 00                	and    %al,(%eax)
+ 1ff:	20 00                	and    %al,(%eax)
+ 201:	00 00                	add    %al,(%eax)
+ 203:	00 0c 00             	add    %cl,(%eax,%eax,1)
+ 206:	00 00                	add    %al,(%eax)
+ 208:	ad                   	lods   %ds:(%esi),%eax
+ 209:	4b                   	dec    %ebx
+ 20a:	e3 c0                	jecxz  1cc <__abi_tag>
+
+Disassembly of section .dynsym:
+
+0000020c <.dynsym>:
+	...
+ 21c:	26 00 00             	add    %al,%es:(%eax)
+	...
+ 227:	00 12                	add    %dl,(%edx)
+ 229:	00 00                	add    %al,(%eax)
+ 22b:	00 87 00 00 00 00    	add    %al,0x0(%edi)
+ 231:	00 00                	add    %al,(%eax)
+ 233:	00 00                	add    %al,(%eax)
+ 235:	00 00                	add    %al,(%eax)
+ 237:	00 20                	add    %ah,(%eax)
+ 239:	00 00                	add    %al,(%eax)
+ 23b:	00 3d 00 00 00 00    	add    %bh,0x0
+ 241:	00 00                	add    %al,(%eax)
+ 243:	00 00                	add    %al,(%eax)
+ 245:	00 00                	add    %al,(%eax)
+ 247:	00 12                	add    %dl,(%edx)
+ 249:	00 00                	add    %al,(%eax)
+ 24b:	00 4b 00             	add    %cl,0x0(%ebx)
+	...
+ 256:	00 00                	add    %al,(%eax)
+ 258:	12 00                	adc    (%eax),%al
+ 25a:	00 00                	add    %al,(%eax)
+ 25c:	17                   	pop    %ss
+	...
+ 265:	00 00                	add    %al,(%eax)
+ 267:	00 22                	add    %ah,(%edx)
+ 269:	00 00                	add    %al,(%eax)
+ 26b:	00 38                	add    %bh,(%eax)
+	...
+ 275:	00 00                	add    %al,(%eax)
+ 277:	00 12                	add    %dl,(%edx)
+ 279:	00 00                	add    %al,(%eax)
+ 27b:	00 44 00 00          	add    %al,0x0(%eax,%eax,1)
+	...
+ 287:	00 12                	add    %dl,(%edx)
+ 289:	00 00                	add    %al,(%eax)
+ 28b:	00 a3 00 00 00 00    	add    %ah,0x0(%ebx)
+ 291:	00 00                	add    %al,(%eax)
+ 293:	00 00                	add    %al,(%eax)
+ 295:	00 00                	add    %al,(%eax)
+ 297:	00 20                	add    %ah,(%eax)
+ 299:	00 00                	add    %al,(%eax)
+ 29b:	00 10                	add    %dl,(%eax)
+	...
+ 2a5:	00 00                	add    %al,(%eax)
+ 2a7:	00 12                	add    %dl,(%edx)
+ 2a9:	00 00                	add    %al,(%eax)
+ 2ab:	00 53 00             	add    %dl,0x0(%ebx)
+	...
+ 2b6:	00 00                	add    %al,(%eax)
+ 2b8:	12 00                	adc    (%eax),%al
+ 2ba:	00 00                	add    %al,(%eax)
+ 2bc:	b2 00                	mov    $0x0,%dl
+	...
+ 2c6:	00 00                	add    %al,(%eax)
+ 2c8:	20 00                	and    %al,(%eax)
+ 2ca:	00 00                	add    %al,(%eax)
+ 2cc:	01 00                	add    %eax,(%eax)
+ 2ce:	00 00                	add    %al,(%eax)
+ 2d0:	04 20                	add    $0x20,%al
+ 2d2:	00 00                	add    %al,(%eax)
+ 2d4:	04 00                	add    $0x0,%al
+ 2d6:	00 00                	add    %al,(%eax)
+ 2d8:	11 00                	adc    %eax,(%eax)
+ 2da:	10 00                	adc    %al,(%eax)
+
+Disassembly of section .dynstr:
+
+000002dc <.dynstr>:
+ 2dc:	00 5f 49             	add    %bl,0x49(%edi)
+ 2df:	4f                   	dec    %edi
+ 2e0:	5f                   	pop    %edi
+ 2e1:	73 74                	jae    357 <__abi_tag+0x18b>
+ 2e3:	64 69 6e 5f 75 73 65 	imul   $0x64657375,%fs:0x5f(%esi),%ebp
+ 2ea:	64 
+ 2eb:	00 73 74             	add    %dh,0x74(%ebx)
+ 2ee:	72 6c                	jb     35c <__abi_tag+0x190>
+ 2f0:	65 6e                	outsb  %gs:(%esi),(%dx)
+ 2f2:	00 5f 5f             	add    %bl,0x5f(%edi)
+ 2f5:	63 78 61             	arpl   %edi,0x61(%eax)
+ 2f8:	5f                   	pop    %edi
+ 2f9:	66 69 6e 61 6c 69    	imul   $0x696c,0x61(%esi),%bp
+ 2ff:	7a 65                	jp     366 <__abi_tag+0x19a>
+ 301:	00 5f 5f             	add    %bl,0x5f(%edi)
+ 304:	6c                   	insb   (%dx),%es:(%edi)
+ 305:	69 62 63 5f 73 74 61 	imul   $0x6174735f,0x63(%edx),%esp
+ 30c:	72 74                	jb     382 <__abi_tag+0x1b6>
+ 30e:	5f                   	pop    %edi
+ 30f:	6d                   	insl   (%dx),%es:(%edi)
+ 310:	61                   	popa
+ 311:	69 6e 00 70 75 74 73 	imul   $0x73747570,0x0(%esi),%ebp
+ 318:	00 70 72             	add    %dh,0x72(%eax)
+ 31b:	69 6e 74 66 00 73 79 	imul   $0x79730066,0x74(%esi),%ebp
+ 322:	73 74                	jae    398 <__abi_tag+0x1cc>
+ 324:	65 6d                	gs insl (%dx),%es:(%edi)
+ 326:	00 67 65             	add    %ah,0x65(%edi)
+ 329:	74 65                	je     390 <__abi_tag+0x1c4>
+ 32b:	67 69 64 00 73 65 74 	imul   $0x72746573,0x0(%si),%esp
+ 332:	72 
+ 333:	65 67 69 64 00 6c 69 	imul   $0x6362696c,%gs:0x0(%si),%esp
+ 33a:	62 63 
+ 33c:	2e 73 6f             	jae,pn 3ae <__abi_tag+0x1e2>
+ 33f:	2e 36 00 47 4c       	cs add %al,%ss:0x4c(%edi)
+ 344:	49                   	dec    %ecx
+ 345:	42                   	inc    %edx
+ 346:	43                   	inc    %ebx
+ 347:	5f                   	pop    %edi
+ 348:	32 2e                	xor    (%esi),%ch
+ 34a:	31 2e                	xor    %ebp,(%esi)
+ 34c:	33 00                	xor    (%eax),%eax
+ 34e:	47                   	inc    %edi
+ 34f:	4c                   	dec    %esp
+ 350:	49                   	dec    %ecx
+ 351:	42                   	inc    %edx
+ 352:	43                   	inc    %ebx
+ 353:	5f                   	pop    %edi
+ 354:	32 2e                	xor    (%esi),%ch
+ 356:	30 00                	xor    %al,(%eax)
+ 358:	47                   	inc    %edi
+ 359:	4c                   	dec    %esp
+ 35a:	49                   	dec    %ecx
+ 35b:	42                   	inc    %edx
+ 35c:	43                   	inc    %ebx
+ 35d:	5f                   	pop    %edi
+ 35e:	32 2e                	xor    (%esi),%ch
+ 360:	33 34 00             	xor    (%eax,%eax,1),%esi
+ 363:	5f                   	pop    %edi
+ 364:	49                   	dec    %ecx
+ 365:	54                   	push   %esp
+ 366:	4d                   	dec    %ebp
+ 367:	5f                   	pop    %edi
+ 368:	64 65 72 65          	fs gs jb 3d1 <__abi_tag+0x205>
+ 36c:	67 69 73 74 65 72 54 	imul   $0x4d547265,0x74(%bp,%di),%esi
+ 373:	4d 
+ 374:	43                   	inc    %ebx
+ 375:	6c                   	insb   (%dx),%es:(%edi)
+ 376:	6f                   	outsl  %ds:(%esi),(%dx)
+ 377:	6e                   	outsb  %ds:(%esi),(%dx)
+ 378:	65 54                	gs push %esp
+ 37a:	61                   	popa
+ 37b:	62 6c 65 00          	bound  %ebp,0x0(%ebp,%eiz,2)
+ 37f:	5f                   	pop    %edi
+ 380:	5f                   	pop    %edi
+ 381:	67 6d                	insl   (%dx),%es:(%di)
+ 383:	6f                   	outsl  %ds:(%esi),(%dx)
+ 384:	6e                   	outsb  %ds:(%esi),(%dx)
+ 385:	5f                   	pop    %edi
+ 386:	73 74                	jae    3fc <__abi_tag+0x230>
+ 388:	61                   	popa
+ 389:	72 74                	jb     3ff <__abi_tag+0x233>
+ 38b:	5f                   	pop    %edi
+ 38c:	5f                   	pop    %edi
+ 38d:	00 5f 49             	add    %bl,0x49(%edi)
+ 390:	54                   	push   %esp
+ 391:	4d                   	dec    %ebp
+ 392:	5f                   	pop    %edi
+ 393:	72 65                	jb     3fa <__abi_tag+0x22e>
+ 395:	67 69 73 74 65 72 54 	imul   $0x4d547265,0x74(%bp,%di),%esi
+ 39c:	4d 
+ 39d:	43                   	inc    %ebx
+ 39e:	6c                   	insb   (%dx),%es:(%edi)
+ 39f:	6f                   	outsl  %ds:(%esi),(%dx)
+ 3a0:	6e                   	outsb  %ds:(%esi),(%dx)
+ 3a1:	65 54                	gs push %esp
+ 3a3:	61                   	popa
+ 3a4:	62 6c 65 00          	bound  %ebp,0x0(%ebp,%eiz,2)
+
+Disassembly of section .gnu.version:
+
+000003a8 <.gnu.version>:
+ 3a8:	00 00                	add    %al,(%eax)
+ 3aa:	02 00                	add    (%eax),%al
+ 3ac:	01 00                	add    %eax,(%eax)
+ 3ae:	03 00                	add    (%eax),%eax
+ 3b0:	03 00                	add    (%eax),%eax
+ 3b2:	04 00                	add    $0x0,%al
+ 3b4:	03 00                	add    (%eax),%eax
+ 3b6:	03 00                	add    (%eax),%eax
+ 3b8:	01 00                	add    %eax,(%eax)
+ 3ba:	03 00                	add    (%eax),%eax
+ 3bc:	03 00                	add    (%eax),%eax
+ 3be:	01 00                	add    %eax,(%eax)
+ 3c0:	01 00                	add    %eax,(%eax)
+
+Disassembly of section .gnu.version_r:
+
+000003c4 <.gnu.version_r>:
+ 3c4:	01 00                	add    %eax,(%eax)
+ 3c6:	03 00                	add    (%eax),%eax
+ 3c8:	5c                   	pop    %esp
+ 3c9:	00 00                	add    %al,(%eax)
+ 3cb:	00 10                	add    %dl,(%eax)
+ 3cd:	00 00                	add    %al,(%eax)
+ 3cf:	00 00                	add    %al,(%eax)
+ 3d1:	00 00                	add    %al,(%eax)
+ 3d3:	00 73 1f             	add    %dh,0x1f(%ebx)
+ 3d6:	69 09 00 00 04 00    	imul   $0x40000,(%ecx),%ecx
+ 3dc:	66 00 00             	data16 add %al,(%eax)
+ 3df:	00 10                	add    %dl,(%eax)
+ 3e1:	00 00                	add    %al,(%eax)
+ 3e3:	00 10                	add    %dl,(%eax)
+ 3e5:	69 69 0d 00 00 03 00 	imul   $0x30000,0xd(%ecx),%ebp
+ 3ec:	72 00                	jb     3ee <__abi_tag+0x222>
+ 3ee:	00 00                	add    %al,(%eax)
+ 3f0:	10 00                	adc    %al,(%eax)
+ 3f2:	00 00                	add    %al,(%eax)
+ 3f4:	b4 91                	mov    $0x91,%ah
+ 3f6:	96                   	xchg   %eax,%esi
+ 3f7:	06                   	push   %es
+ 3f8:	00 00                	add    %al,(%eax)
+ 3fa:	02 00                	add    (%eax),%al
+ 3fc:	7c 00                	jl     3fe <__abi_tag+0x232>
+ 3fe:	00 00                	add    %al,(%eax)
+ 400:	00 00                	add    %al,(%eax)
+	...
+
+Disassembly of section .rel.dyn:
+
+00000404 <.rel.dyn>:
+ 404:	c4 3e                	les    (%esi),%edi
+ 406:	00 00                	add    %al,(%eax)
+ 408:	08 00                	or     %al,(%eax)
+ 40a:	00 00                	add    %al,(%eax)
+ 40c:	c8 3e 00 00          	enter  $0x3e,$0x0
+ 410:	08 00                	or     %al,(%eax)
+ 412:	00 00                	add    %al,(%eax)
+ 414:	f8                   	clc
+ 415:	3f                   	aas
+ 416:	00 00                	add    %al,(%eax)
+ 418:	08 00                	or     %al,(%eax)
+ 41a:	00 00                	add    %al,(%eax)
+ 41c:	04 40                	add    $0x40,%al
+ 41e:	00 00                	add    %al,(%eax)
+ 420:	08 00                	or     %al,(%eax)
+ 422:	00 00                	add    %al,(%eax)
+ 424:	ec                   	in     (%dx),%al
+ 425:	3f                   	aas
+ 426:	00 00                	add    %al,(%eax)
+ 428:	06                   	push   %es
+ 429:	02 00                	add    (%eax),%al
+ 42b:	00 f0                	add    %dh,%al
+ 42d:	3f                   	aas
+ 42e:	00 00                	add    %al,(%eax)
+ 430:	06                   	push   %es
+ 431:	05 00 00 f4 3f       	add    $0x3ff40000,%eax
+ 436:	00 00                	add    %al,(%eax)
+ 438:	06                   	push   %es
+ 439:	08 00                	or     %al,(%eax)
+ 43b:	00 fc                	add    %bh,%ah
+ 43d:	3f                   	aas
+ 43e:	00 00                	add    %al,(%eax)
+ 440:	06                   	push   %es
+ 441:	0b 00                	or     (%eax),%eax
+	...
+
+Disassembly of section .rel.plt:
+
+00000444 <.rel.plt>:
+ 444:	d0 3f                	sarb   $1,(%edi)
+ 446:	00 00                	add    %al,(%eax)
+ 448:	07                   	pop    %es
+ 449:	01 00                	add    %eax,(%eax)
+ 44b:	00 d4                	add    %dl,%ah
+ 44d:	3f                   	aas
+ 44e:	00 00                	add    %al,(%eax)
+ 450:	07                   	pop    %es
+ 451:	03 00                	add    (%eax),%eax
+ 453:	00 d8                	add    %bl,%al
+ 455:	3f                   	aas
+ 456:	00 00                	add    %al,(%eax)
+ 458:	07                   	pop    %es
+ 459:	04 00                	add    $0x0,%al
+ 45b:	00 dc                	add    %bl,%ah
+ 45d:	3f                   	aas
+ 45e:	00 00                	add    %al,(%eax)
+ 460:	07                   	pop    %es
+ 461:	06                   	push   %es
+ 462:	00 00                	add    %al,(%eax)
+ 464:	e0 3f                	loopne 4a5 <__abi_tag+0x2d9>
+ 466:	00 00                	add    %al,(%eax)
+ 468:	07                   	pop    %es
+ 469:	07                   	pop    %es
+ 46a:	00 00                	add    %al,(%eax)
+ 46c:	e4 3f                	in     $0x3f,%al
+ 46e:	00 00                	add    %al,(%eax)
+ 470:	07                   	pop    %es
+ 471:	09 00                	or     %eax,(%eax)
+ 473:	00 e8                	add    %ch,%al
+ 475:	3f                   	aas
+ 476:	00 00                	add    %al,(%eax)
+ 478:	07                   	pop    %es
+ 479:	0a 00                	or     (%eax),%al
+	...
+
+Disassembly of section .init:
+
+00001000 <_init>:
+    1000:	f3 0f 1e fb          	endbr32
+    1004:	53                   	push   %ebx
+    1005:	83 ec 08             	sub    $0x8,%esp
+    1008:	e8 e3 00 00 00       	call   10f0 <__x86.get_pc_thunk.bx>
+    100d:	81 c3 b7 2f 00 00    	add    $0x2fb7,%ebx
+    1013:	8b 83 30 00 00 00    	mov    0x30(%ebx),%eax
+    1019:	85 c0                	test   %eax,%eax
+    101b:	74 02                	je     101f <_init+0x1f>
+    101d:	ff d0                	call   *%eax
+    101f:	83 c4 08             	add    $0x8,%esp
+    1022:	5b                   	pop    %ebx
+    1023:	c3                   	ret
+
+Disassembly of section .plt:
+
+00001030 <__libc_start_main@plt-0x10>:
+    1030:	ff b3 04 00 00 00    	push   0x4(%ebx)
+    1036:	ff a3 08 00 00 00    	jmp    *0x8(%ebx)
+    103c:	00 00                	add    %al,(%eax)
+	...
+
+00001040 <__libc_start_main@plt>:
+    1040:	ff a3 0c 00 00 00    	jmp    *0xc(%ebx)
+    1046:	68 00 00 00 00       	push   $0x0
+    104b:	e9 e0 ff ff ff       	jmp    1030 <_init+0x30>
+
+00001050 <printf@plt>:
+    1050:	ff a3 10 00 00 00    	jmp    *0x10(%ebx)
+    1056:	68 08 00 00 00       	push   $0x8
+    105b:	e9 d0 ff ff ff       	jmp    1030 <_init+0x30>
+
+00001060 <getegid@plt>:
+    1060:	ff a3 14 00 00 00    	jmp    *0x14(%ebx)
+    1066:	68 10 00 00 00       	push   $0x10
+    106b:	e9 c0 ff ff ff       	jmp    1030 <_init+0x30>
+
+00001070 <puts@plt>:
+    1070:	ff a3 18 00 00 00    	jmp    *0x18(%ebx)
+    1076:	68 18 00 00 00       	push   $0x18
+    107b:	e9 b0 ff ff ff       	jmp    1030 <_init+0x30>
+
+00001080 <system@plt>:
+    1080:	ff a3 1c 00 00 00    	jmp    *0x1c(%ebx)
+    1086:	68 20 00 00 00       	push   $0x20
+    108b:	e9 a0 ff ff ff       	jmp    1030 <_init+0x30>
+
+00001090 <strlen@plt>:
+    1090:	ff a3 20 00 00 00    	jmp    *0x20(%ebx)
+    1096:	68 28 00 00 00       	push   $0x28
+    109b:	e9 90 ff ff ff       	jmp    1030 <_init+0x30>
+
+000010a0 <setregid@plt>:
+    10a0:	ff a3 24 00 00 00    	jmp    *0x24(%ebx)
+    10a6:	68 30 00 00 00       	push   $0x30
+    10ab:	e9 80 ff ff ff       	jmp    1030 <_init+0x30>
+
+Disassembly of section .plt.got:
+
+000010b0 <__cxa_finalize@plt>:
+    10b0:	ff a3 2c 00 00 00    	jmp    *0x2c(%ebx)
+    10b6:	66 90                	xchg   %ax,%ax
+
+Disassembly of section .text:
+
+000010c0 <_start>:
+    10c0:	f3 0f 1e fb          	endbr32
+    10c4:	31 ed                	xor    %ebp,%ebp
+    10c6:	5e                   	pop    %esi
+    10c7:	89 e1                	mov    %esp,%ecx
+    10c9:	83 e4 f0             	and    $0xfffffff0,%esp
+    10cc:	50                   	push   %eax
+    10cd:	54                   	push   %esp
+    10ce:	52                   	push   %edx
+    10cf:	e8 18 00 00 00       	call   10ec <_start+0x2c>
+    10d4:	81 c3 f0 2e 00 00    	add    $0x2ef0,%ebx
+    10da:	6a 00                	push   $0x0
+    10dc:	6a 00                	push   $0x0
+    10de:	51                   	push   %ecx
+    10df:	56                   	push   %esi
+    10e0:	ff b3 34 00 00 00    	push   0x34(%ebx)
+    10e6:	e8 55 ff ff ff       	call   1040 <__libc_start_main@plt>
+    10eb:	f4                   	hlt
+    10ec:	8b 1c 24             	mov    (%esp),%ebx
+    10ef:	c3                   	ret
+
+000010f0 <__x86.get_pc_thunk.bx>:
+    10f0:	8b 1c 24             	mov    (%esp),%ebx
+    10f3:	c3                   	ret
+    10f4:	66 90                	xchg   %ax,%ax
+    10f6:	66 90                	xchg   %ax,%ax
+    10f8:	66 90                	xchg   %ax,%ax
+    10fa:	66 90                	xchg   %ax,%ax
+    10fc:	66 90                	xchg   %ax,%ax
+    10fe:	66 90                	xchg   %ax,%ax
+
+00001100 <deregister_tm_clones>:
+    1100:	e8 e4 00 00 00       	call   11e9 <__x86.get_pc_thunk.dx>
+    1105:	81 c2 bf 2e 00 00    	add    $0x2ebf,%edx
+    110b:	8d 8a 48 00 00 00    	lea    0x48(%edx),%ecx
+    1111:	8d 82 48 00 00 00    	lea    0x48(%edx),%eax
+    1117:	39 c8                	cmp    %ecx,%eax
+    1119:	74 1d                	je     1138 <deregister_tm_clones+0x38>
+    111b:	8b 82 28 00 00 00    	mov    0x28(%edx),%eax
+    1121:	85 c0                	test   %eax,%eax
+    1123:	74 13                	je     1138 <deregister_tm_clones+0x38>
+    1125:	55                   	push   %ebp
+    1126:	89 e5                	mov    %esp,%ebp
+    1128:	83 ec 14             	sub    $0x14,%esp
+    112b:	51                   	push   %ecx
+    112c:	ff d0                	call   *%eax
+    112e:	83 c4 10             	add    $0x10,%esp
+    1131:	c9                   	leave
+    1132:	c3                   	ret
+    1133:	8d 74 26 00          	lea    0x0(%esi,%eiz,1),%esi
+    1137:	90                   	nop
+    1138:	c3                   	ret
+    1139:	8d b4 26 00 00 00 00 	lea    0x0(%esi,%eiz,1),%esi
+
+00001140 <register_tm_clones>:
+    1140:	e8 a4 00 00 00       	call   11e9 <__x86.get_pc_thunk.dx>
+    1145:	81 c2 7f 2e 00 00    	add    $0x2e7f,%edx
+    114b:	55                   	push   %ebp
+    114c:	89 e5                	mov    %esp,%ebp
+    114e:	53                   	push   %ebx
+    114f:	8d 8a 48 00 00 00    	lea    0x48(%edx),%ecx
+    1155:	8d 82 48 00 00 00    	lea    0x48(%edx),%eax
+    115b:	83 ec 04             	sub    $0x4,%esp
+    115e:	29 c8                	sub    %ecx,%eax
+    1160:	89 c3                	mov    %eax,%ebx
+    1162:	c1 e8 1f             	shr    $0x1f,%eax
+    1165:	c1 fb 02             	sar    $0x2,%ebx
+    1168:	01 d8                	add    %ebx,%eax
+    116a:	d1 f8                	sar    $1,%eax
+    116c:	74 14                	je     1182 <register_tm_clones+0x42>
+    116e:	8b 92 38 00 00 00    	mov    0x38(%edx),%edx
+    1174:	85 d2                	test   %edx,%edx
+    1176:	74 0a                	je     1182 <register_tm_clones+0x42>
+    1178:	83 ec 08             	sub    $0x8,%esp
+    117b:	50                   	push   %eax
+    117c:	51                   	push   %ecx
+    117d:	ff d2                	call   *%edx
+    117f:	83 c4 10             	add    $0x10,%esp
+    1182:	8b 5d fc             	mov    -0x4(%ebp),%ebx
+    1185:	c9                   	leave
+    1186:	c3                   	ret
+    1187:	8d b4 26 00 00 00 00 	lea    0x0(%esi,%eiz,1),%esi
+    118e:	66 90                	xchg   %ax,%ax
+
+00001190 <__do_global_dtors_aux>:
+    1190:	f3 0f 1e fb          	endbr32
+    1194:	55                   	push   %ebp
+    1195:	89 e5                	mov    %esp,%ebp
+    1197:	53                   	push   %ebx
+    1198:	e8 53 ff ff ff       	call   10f0 <__x86.get_pc_thunk.bx>
+    119d:	81 c3 27 2e 00 00    	add    $0x2e27,%ebx
+    11a3:	83 ec 04             	sub    $0x4,%esp
+    11a6:	80 bb 48 00 00 00 00 	cmpb   $0x0,0x48(%ebx)
+    11ad:	75 27                	jne    11d6 <__do_global_dtors_aux+0x46>
+    11af:	8b 83 2c 00 00 00    	mov    0x2c(%ebx),%eax
+    11b5:	85 c0                	test   %eax,%eax
+    11b7:	74 11                	je     11ca <__do_global_dtors_aux+0x3a>
+    11b9:	83 ec 0c             	sub    $0xc,%esp
+    11bc:	ff b3 40 00 00 00    	push   0x40(%ebx)
+    11c2:	e8 e9 fe ff ff       	call   10b0 <__cxa_finalize@plt>
+    11c7:	83 c4 10             	add    $0x10,%esp
+    11ca:	e8 31 ff ff ff       	call   1100 <deregister_tm_clones>
+    11cf:	c6 83 48 00 00 00 01 	movb   $0x1,0x48(%ebx)
+    11d6:	8b 5d fc             	mov    -0x4(%ebp),%ebx
+    11d9:	c9                   	leave
+    11da:	c3                   	ret
+    11db:	8d 74 26 00          	lea    0x0(%esi,%eiz,1),%esi
+    11df:	90                   	nop
+
+000011e0 <frame_dummy>:
+    11e0:	f3 0f 1e fb          	endbr32
+    11e4:	e9 57 ff ff ff       	jmp    1140 <register_tm_clones>
+
+000011e9 <__x86.get_pc_thunk.dx>:
+    11e9:	8b 14 24             	mov    (%esp),%edx
+    11ec:	c3                   	ret
+
+000011ed <check_password>:
+    11ed:	55                   	push   %ebp
+    11ee:	89 e5                	mov    %esp,%ebp
+    11f0:	83 ec 10             	sub    $0x10,%esp
+    11f3:	e8 29 01 00 00       	call   1321 <__x86.get_pc_thunk.ax>
+    11f8:	05 cc 2d 00 00       	add    $0x2dcc,%eax
+    11fd:	8b 45 08             	mov    0x8(%ebp),%eax
+    1200:	89 45 f4             	mov    %eax,-0xc(%ebp)
+    1203:	c7 45 f8 00 00 00 00 	movl   $0x0,-0x8(%ebp)
+    120a:	c7 45 fc 00 00 00 00 	movl   $0x0,-0x4(%ebp)
+    1211:	eb 18                	jmp    122b <check_password+0x3e>
+    1213:	8b 45 fc             	mov    -0x4(%ebp),%eax
+    1216:	8d 14 85 00 00 00 00 	lea    0x0(,%eax,4),%edx
+    121d:	8b 45 f4             	mov    -0xc(%ebp),%eax
+    1220:	01 d0                	add    %edx,%eax
+    1222:	8b 00                	mov    (%eax),%eax
+    1224:	01 45 f8             	add    %eax,-0x8(%ebp)
+    1227:	83 45 fc 01          	addl   $0x1,-0x4(%ebp)
+    122b:	83 7d fc 04          	cmpl   $0x4,-0x4(%ebp)
+    122f:	7e e2                	jle    1213 <check_password+0x26>
+    1231:	8b 45 f8             	mov    -0x8(%ebp),%eax
+    1234:	c9                   	leave
+    1235:	c3                   	ret
+
+00001236 <main>:
+    1236:	8d 4c 24 04          	lea    0x4(%esp),%ecx
+    123a:	83 e4 f0             	and    $0xfffffff0,%esp
+    123d:	ff 71 fc             	push   -0x4(%ecx)
+    1240:	55                   	push   %ebp
+    1241:	89 e5                	mov    %esp,%ebp
+    1243:	56                   	push   %esi
+    1244:	53                   	push   %ebx
+    1245:	51                   	push   %ecx
+    1246:	83 ec 0c             	sub    $0xc,%esp
+    1249:	e8 a2 fe ff ff       	call   10f0 <__x86.get_pc_thunk.bx>
+    124e:	81 c3 76 2d 00 00    	add    $0x2d76,%ebx
+    1254:	89 ce                	mov    %ecx,%esi
+    1256:	83 3e 01             	cmpl   $0x1,(%esi)
+    1259:	7f 22                	jg     127d <main+0x47>
+    125b:	8b 46 04             	mov    0x4(%esi),%eax
+    125e:	8b 00                	mov    (%eax),%eax
+    1260:	83 ec 08             	sub    $0x8,%esp
+    1263:	50                   	push   %eax
+    1264:	8d 83 44 e0 ff ff    	lea    -0x1fbc(%ebx),%eax
+    126a:	50                   	push   %eax
+    126b:	e8 e0 fd ff ff       	call   1050 <printf@plt>
+    1270:	83 c4 10             	add    $0x10,%esp
+    1273:	b8 00 00 00 00       	mov    $0x0,%eax
+    1278:	e9 99 00 00 00       	jmp    1316 <main+0xe0>
+    127d:	8b 46 04             	mov    0x4(%esi),%eax
+    1280:	83 c0 04             	add    $0x4,%eax
+    1283:	8b 00                	mov    (%eax),%eax
+    1285:	83 ec 0c             	sub    $0xc,%esp
+    1288:	50                   	push   %eax
+    1289:	e8 02 fe ff ff       	call   1090 <strlen@plt>
+    128e:	83 c4 10             	add    $0x10,%esp
+    1291:	83 f8 14             	cmp    $0x14,%eax
+    1294:	74 19                	je     12af <main+0x79>
+    1296:	83 ec 0c             	sub    $0xc,%esp
+    1299:	8d 83 5c e0 ff ff    	lea    -0x1fa4(%ebx),%eax
+    129f:	50                   	push   %eax
+    12a0:	e8 cb fd ff ff       	call   1070 <puts@plt>
+    12a5:	83 c4 10             	add    $0x10,%esp
+    12a8:	b8 00 00 00 00       	mov    $0x0,%eax
+    12ad:	eb 67                	jmp    1316 <main+0xe0>
+    12af:	8b 46 04             	mov    0x4(%esi),%eax
+    12b2:	83 c0 04             	add    $0x4,%eax
+    12b5:	8b 00                	mov    (%eax),%eax
+    12b7:	83 ec 0c             	sub    $0xc,%esp
+    12ba:	50                   	push   %eax
+    12bb:	e8 2d ff ff ff       	call   11ed <check_password>
+    12c0:	83 c4 10             	add    $0x10,%esp
+    12c3:	8b 93 44 00 00 00    	mov    0x44(%ebx),%edx
+    12c9:	39 d0                	cmp    %edx,%eax
+    12cb:	75 32                	jne    12ff <main+0xc9>
+    12cd:	e8 8e fd ff ff       	call   1060 <getegid@plt>
+    12d2:	89 c6                	mov    %eax,%esi
+    12d4:	e8 87 fd ff ff       	call   1060 <getegid@plt>
+    12d9:	83 ec 08             	sub    $0x8,%esp
+    12dc:	56                   	push   %esi
+    12dd:	50                   	push   %eax
+    12de:	e8 bd fd ff ff       	call   10a0 <setregid@plt>
+    12e3:	83 c4 10             	add    $0x10,%esp
+    12e6:	83 ec 0c             	sub    $0xc,%esp
+    12e9:	8d 83 7f e0 ff ff    	lea    -0x1f81(%ebx),%eax
+    12ef:	50                   	push   %eax
+    12f0:	e8 8b fd ff ff       	call   1080 <system@plt>
+    12f5:	83 c4 10             	add    $0x10,%esp
+    12f8:	b8 00 00 00 00       	mov    $0x0,%eax
+    12fd:	eb 17                	jmp    1316 <main+0xe0>
+    12ff:	83 ec 0c             	sub    $0xc,%esp
+    1302:	8d 83 8d e0 ff ff    	lea    -0x1f73(%ebx),%eax
+    1308:	50                   	push   %eax
+    1309:	e8 62 fd ff ff       	call   1070 <puts@plt>
+    130e:	83 c4 10             	add    $0x10,%esp
+    1311:	b8 00 00 00 00       	mov    $0x0,%eax
+    1316:	8d 65 f4             	lea    -0xc(%ebp),%esp
+    1319:	59                   	pop    %ecx
+    131a:	5b                   	pop    %ebx
+    131b:	5e                   	pop    %esi
+    131c:	5d                   	pop    %ebp
+    131d:	8d 61 fc             	lea    -0x4(%ecx),%esp
+    1320:	c3                   	ret
+
+00001321 <__x86.get_pc_thunk.ax>:
+    1321:	8b 04 24             	mov    (%esp),%eax
+    1324:	c3                   	ret
+
+Disassembly of section .fini:
+
+00001328 <_fini>:
+    1328:	f3 0f 1e fb          	endbr32
+    132c:	53                   	push   %ebx
+    132d:	83 ec 08             	sub    $0x8,%esp
+    1330:	e8 bb fd ff ff       	call   10f0 <__x86.get_pc_thunk.bx>
+    1335:	81 c3 8f 2c 00 00    	add    $0x2c8f,%ebx
+    133b:	83 c4 08             	add    $0x8,%esp
+    133e:	5b                   	pop    %ebx
+    133f:	c3                   	ret
+
+Disassembly of section .rodata:
+
+00002000 <_fp_hw>:
+    2000:	03 00                	add    (%eax),%eax
+	...
+
+00002004 <_IO_stdin_used>:
+    2004:	01 00                	add    %eax,(%eax)
+    2006:	02 00                	add    (%eax),%al
+    2008:	75 73                	jne    207d <__GNU_EH_FRAME_HDR+0x19>
+    200a:	61                   	popa
+    200b:	67 65 20 3a          	and    %bh,%gs:(%bp,%si)
+    200f:	20 25 73 20 5b 70    	and    %ah,0x705b2073
+    2015:	61                   	popa
+    2016:	73 73                	jae    208b <__GNU_EH_FRAME_HDR+0x27>
+    2018:	63 6f 64             	arpl   %ebp,0x64(%edi)
+    201b:	65 5d                	gs pop %ebp
+    201d:	0a 00                	or     (%eax),%al
+    201f:	00 70 61             	add    %dh,0x61(%eax)
+    2022:	73 73                	jae    2097 <__GNU_EH_FRAME_HDR+0x33>
+    2024:	63 6f 64             	arpl   %ebp,0x64(%edi)
+    2027:	65 20 6c 65 6e       	and    %ch,%gs:0x6e(%ebp,%eiz,2)
+    202c:	67 74 68             	addr16 je 2097 <__GNU_EH_FRAME_HDR+0x33>
+    202f:	20 73 68             	and    %dh,0x68(%ebx)
+    2032:	6f                   	outsl  %ds:(%esi),(%dx)
+    2033:	75 6c                	jne    20a1 <__GNU_EH_FRAME_HDR+0x3d>
+    2035:	64 20 62 65          	and    %ah,%fs:0x65(%edx)
+    2039:	20 32                	and    %dh,(%edx)
+    203b:	30 20                	xor    %ah,(%eax)
+    203d:	62 79 74             	bound  %edi,0x74(%ecx)
+    2040:	65 73 00             	gs jae 2043 <_IO_stdin_used+0x3f>
+    2043:	2f                   	das
+    2044:	62 69 6e             	bound  %ebp,0x6e(%ecx)
+    2047:	2f                   	das
+    2048:	63 61 74             	arpl   %esp,0x74(%ecx)
+    204b:	20 66 6c             	and    %ah,0x6c(%esi)
+    204e:	61                   	popa
+    204f:	67 00 77 72          	add    %dh,0x72(%bx)
+    2053:	6f                   	outsl  %ds:(%esi),(%dx)
+    2054:	6e                   	outsb  %ds:(%esi),(%dx)
+    2055:	67 20 70 61          	and    %dh,0x61(%bx,%si)
+    2059:	73 73                	jae    20ce <__GNU_EH_FRAME_HDR+0x6a>
+    205b:	63 6f 64             	arpl   %ebp,0x64(%edi)
+    205e:	65                   	gs
+    205f:	2e                   	cs
+	...
+
+Disassembly of section .eh_frame_hdr:
+
+00002064 <__GNU_EH_FRAME_HDR>:
+    2064:	01 1b                	add    %ebx,(%ebx)
+    2066:	03 3b                	add    (%ebx),%edi
+    2068:	38 00                	cmp    %al,(%eax)
+    206a:	00 00                	add    %al,(%eax)
+    206c:	06                   	push   %es
+    206d:	00 00                	add    %al,(%eax)
+    206f:	00 cc                	add    %cl,%ah
+    2071:	ef                   	out    %eax,(%dx)
+    2072:	ff                   	(bad)
+    2073:	ff 68 00             	ljmp   *0x0(%eax)
+    2076:	00 00                	add    %al,(%eax)
+    2078:	4c                   	dec    %esp
+    2079:	f0 ff                	lock (bad)
+    207b:	ff 8c 00 00 00 5c f0 	decl   -0xfa40000(%eax,%eax,1)
+    2082:	ff                   	(bad)
+    2083:	ff 54 00 00          	call   *0x0(%eax,%eax,1)
+    2087:	00 89 f1 ff ff a0    	add    %cl,-0x5f00000f(%ecx)
+    208d:	00 00                	add    %al,(%eax)
+    208f:	00 d2                	add    %dl,%dl
+    2091:	f1                   	int1
+    2092:	ff                   	(bad)
+    2093:	ff c0                	inc    %eax
+    2095:	00 00                	add    %al,(%eax)
+    2097:	00 bd f2 ff ff fc    	add    %bh,-0x300000e(%ebp)
+    209d:	00 00                	add    %al,(%eax)
+	...
+
+Disassembly of section .eh_frame:
+
+000020a0 <__FRAME_END__-0xd4>:
+    20a0:	14 00                	adc    $0x0,%al
+    20a2:	00 00                	add    %al,(%eax)
+    20a4:	00 00                	add    %al,(%eax)
+    20a6:	00 00                	add    %al,(%eax)
+    20a8:	01 7a 52             	add    %edi,0x52(%edx)
+    20ab:	00 01                	add    %al,(%ecx)
+    20ad:	7c 08                	jl     20b7 <__GNU_EH_FRAME_HDR+0x53>
+    20af:	01 1b                	add    %ebx,(%ebx)
+    20b1:	0c 04                	or     $0x4,%al
+    20b3:	04 88                	add    $0x88,%al
+    20b5:	01 00                	add    %eax,(%eax)
+    20b7:	00 10                	add    %dl,(%eax)
+    20b9:	00 00                	add    %al,(%eax)
+    20bb:	00 1c 00             	add    %bl,(%eax,%eax,1)
+    20be:	00 00                	add    %al,(%eax)
+    20c0:	00 f0                	add    %dh,%al
+    20c2:	ff                   	(bad)
+    20c3:	ff 30                	push   (%eax)
+    20c5:	00 00                	add    %al,(%eax)
+    20c7:	00 00                	add    %al,(%eax)
+    20c9:	44                   	inc    %esp
+    20ca:	07                   	pop    %es
+    20cb:	08 20                	or     %ah,(%eax)
+    20cd:	00 00                	add    %al,(%eax)
+    20cf:	00 30                	add    %dh,(%eax)
+    20d1:	00 00                	add    %al,(%eax)
+    20d3:	00 5c ef ff          	add    %bl,-0x1(%edi,%ebp,8)
+    20d7:	ff 80 00 00 00 00    	incl   0x0(%eax)
+    20dd:	0e                   	push   %cs
+    20de:	08 46 0e             	or     %al,0xe(%esi)
+    20e1:	0c 4a                	or     $0x4a,%al
+    20e3:	0f 0b                	ud2
+    20e5:	74 04                	je     20eb <__GNU_EH_FRAME_HDR+0x87>
+    20e7:	78 00                	js     20e9 <__GNU_EH_FRAME_HDR+0x85>
+    20e9:	3f                   	aas
+    20ea:	1a 3b                	sbb    (%ebx),%bh
+    20ec:	2a 32                	sub    (%edx),%dh
+    20ee:	24 22                	and    $0x22,%al
+    20f0:	10 00                	adc    %al,(%eax)
+    20f2:	00 00                	add    %al,(%eax)
+    20f4:	54                   	push   %esp
+    20f5:	00 00                	add    %al,(%eax)
+    20f7:	00 b8 ef ff ff 08    	add    %bh,0x8ffffef(%eax)
+    20fd:	00 00                	add    %al,(%eax)
+    20ff:	00 00                	add    %al,(%eax)
+    2101:	00 00                	add    %al,(%eax)
+    2103:	00 1c 00             	add    %bl,(%eax,%eax,1)
+    2106:	00 00                	add    %al,(%eax)
+    2108:	68 00 00 00 e1       	push   $0xe1000000
+    210d:	f0 ff                	lock (bad)
+    210f:	ff 49 00             	decl   0x0(%ecx)
+    2112:	00 00                	add    %al,(%eax)
+    2114:	00 41 0e             	add    %al,0xe(%ecx)
+    2117:	08 85 02 42 0d 05    	or     %al,0x50d4202(%ebp)
+    211d:	02 45 c5             	add    -0x3b(%ebp),%al
+    2120:	0c 04                	or     $0x4,%al
+    2122:	04 00                	add    $0x0,%al
+    2124:	38 00                	cmp    %al,(%eax)
+    2126:	00 00                	add    %al,(%eax)
+    2128:	88 00                	mov    %al,(%eax)
+    212a:	00 00                	add    %al,(%eax)
+    212c:	0a f1                	or     %cl,%dh
+    212e:	ff                   	(bad)
+    212f:	ff                   	ljmp   (bad)
+    2130:	eb 00                	jmp    2132 <__GNU_EH_FRAME_HDR+0xce>
+    2132:	00 00                	add    %al,(%eax)
+    2134:	00 44 0c 01          	add    %al,0x1(%esp,%ecx,1)
+    2138:	00 49 10             	add    %cl,0x10(%ecx)
+    213b:	05 02 75 00 43       	add    $0x43007502,%eax
+    2140:	0f 03 75 74          	lsl    0x74(%ebp),%esi
+    2144:	06                   	push   %es
+    2145:	10 06                	adc    %al,(%esi)
+    2147:	02 75 7c             	add    0x7c(%ebp),%dh
+    214a:	10 03                	adc    %al,(%ebx)
+    214c:	02 75 78             	add    0x78(%ebp),%dh
+    214f:	02 d4                	add    %ah,%dl
+    2151:	c1 0c 01 00          	rorl   $0x0,(%ecx,%eax,1)
+    2155:	41                   	inc    %ecx
+    2156:	c3                   	ret
+    2157:	41                   	inc    %ecx
+    2158:	c6 41 c5 43          	movb   $0x43,-0x3b(%ecx)
+    215c:	0c 04                	or     $0x4,%al
+    215e:	04 00                	add    $0x0,%al
+    2160:	10 00                	adc    %al,(%eax)
+    2162:	00 00                	add    %al,(%eax)
+    2164:	c4 00                	les    (%eax),%eax
+    2166:	00 00                	add    %al,(%eax)
+    2168:	b9 f1 ff ff 04       	mov    $0x4fffff1,%ecx
+    216d:	00 00                	add    %al,(%eax)
+    216f:	00 00                	add    %al,(%eax)
+    2171:	00 00                	add    %al,(%eax)
+	...
+
+00002174 <__FRAME_END__>:
+    2174:	00 00                	add    %al,(%eax)
+	...
+
+Disassembly of section .init_array:
+
+00003ec4 <__frame_dummy_init_array_entry>:
+    3ec4:	e0 11                	loopne 3ed7 <_DYNAMIC+0xb>
+	...
+
+Disassembly of section .fini_array:
+
+00003ec8 <__do_global_dtors_aux_fini_array_entry>:
+    3ec8:	90                   	nop
+    3ec9:	11 00                	adc    %eax,(%eax)
+	...
+
+Disassembly of section .dynamic:
+
+00003ecc <_DYNAMIC>:
+    3ecc:	01 00                	add    %eax,(%eax)
+    3ece:	00 00                	add    %al,(%eax)
+    3ed0:	5c                   	pop    %esp
+    3ed1:	00 00                	add    %al,(%eax)
+    3ed3:	00 0c 00             	add    %cl,(%eax,%eax,1)
+    3ed6:	00 00                	add    %al,(%eax)
+    3ed8:	00 10                	add    %dl,(%eax)
+    3eda:	00 00                	add    %al,(%eax)
+    3edc:	0d 00 00 00 28       	or     $0x28000000,%eax
+    3ee1:	13 00                	adc    (%eax),%eax
+    3ee3:	00 19                	add    %bl,(%ecx)
+    3ee5:	00 00                	add    %al,(%eax)
+    3ee7:	00 c4                	add    %al,%ah
+    3ee9:	3e 00 00             	add    %al,%ds:(%eax)
+    3eec:	1b 00                	sbb    (%eax),%eax
+    3eee:	00 00                	add    %al,(%eax)
+    3ef0:	04 00                	add    $0x0,%al
+    3ef2:	00 00                	add    %al,(%eax)
+    3ef4:	1a 00                	sbb    (%eax),%al
+    3ef6:	00 00                	add    %al,(%eax)
+    3ef8:	c8 3e 00 00          	enter  $0x3e,$0x0
+    3efc:	1c 00                	sbb    $0x0,%al
+    3efe:	00 00                	add    %al,(%eax)
+    3f00:	04 00                	add    $0x0,%al
+    3f02:	00 00                	add    %al,(%eax)
+    3f04:	f5                   	cmc
+    3f05:	fe                   	(bad)
+    3f06:	ff 6f ec             	ljmp   *-0x14(%edi)
+    3f09:	01 00                	add    %eax,(%eax)
+    3f0b:	00 05 00 00 00 dc    	add    %al,0xdc000000
+    3f11:	02 00                	add    (%eax),%al
+    3f13:	00 06                	add    %al,(%esi)
+    3f15:	00 00                	add    %al,(%eax)
+    3f17:	00 0c 02             	add    %cl,(%edx,%eax,1)
+    3f1a:	00 00                	add    %al,(%eax)
+    3f1c:	0a 00                	or     (%eax),%al
+    3f1e:	00 00                	add    %al,(%eax)
+    3f20:	cc                   	int3
+    3f21:	00 00                	add    %al,(%eax)
+    3f23:	00 0b                	add    %cl,(%ebx)
+    3f25:	00 00                	add    %al,(%eax)
+    3f27:	00 10                	add    %dl,(%eax)
+    3f29:	00 00                	add    %al,(%eax)
+    3f2b:	00 15 00 00 00 00    	add    %dl,0x0
+    3f31:	00 00                	add    %al,(%eax)
+    3f33:	00 03                	add    %al,(%ebx)
+    3f35:	00 00                	add    %al,(%eax)
+    3f37:	00 c4                	add    %al,%ah
+    3f39:	3f                   	aas
+    3f3a:	00 00                	add    %al,(%eax)
+    3f3c:	02 00                	add    (%eax),%al
+    3f3e:	00 00                	add    %al,(%eax)
+    3f40:	38 00                	cmp    %al,(%eax)
+    3f42:	00 00                	add    %al,(%eax)
+    3f44:	14 00                	adc    $0x0,%al
+    3f46:	00 00                	add    %al,(%eax)
+    3f48:	11 00                	adc    %eax,(%eax)
+    3f4a:	00 00                	add    %al,(%eax)
+    3f4c:	17                   	pop    %ss
+    3f4d:	00 00                	add    %al,(%eax)
+    3f4f:	00 44 04 00          	add    %al,0x0(%esp,%eax,1)
+    3f53:	00 11                	add    %dl,(%ecx)
+    3f55:	00 00                	add    %al,(%eax)
+    3f57:	00 04 04             	add    %al,(%esp,%eax,1)
+    3f5a:	00 00                	add    %al,(%eax)
+    3f5c:	12 00                	adc    (%eax),%al
+    3f5e:	00 00                	add    %al,(%eax)
+    3f60:	40                   	inc    %eax
+    3f61:	00 00                	add    %al,(%eax)
+    3f63:	00 13                	add    %dl,(%ebx)
+    3f65:	00 00                	add    %al,(%eax)
+    3f67:	00 08                	add    %cl,(%eax)
+    3f69:	00 00                	add    %al,(%eax)
+    3f6b:	00 1e                	add    %bl,(%esi)
+    3f6d:	00 00                	add    %al,(%eax)
+    3f6f:	00 08                	add    %cl,(%eax)
+    3f71:	00 00                	add    %al,(%eax)
+    3f73:	00 fb                	add    %bh,%bl
+    3f75:	ff                   	(bad)
+    3f76:	ff 6f 01             	ljmp   *0x1(%edi)
+    3f79:	00 00                	add    %al,(%eax)
+    3f7b:	08 fe                	or     %bh,%dh
+    3f7d:	ff                   	(bad)
+    3f7e:	ff 6f c4             	ljmp   *-0x3c(%edi)
+    3f81:	03 00                	add    (%eax),%eax
+    3f83:	00 ff                	add    %bh,%bh
+    3f85:	ff                   	(bad)
+    3f86:	ff 6f 01             	ljmp   *0x1(%edi)
+    3f89:	00 00                	add    %al,(%eax)
+    3f8b:	00 f0                	add    %dh,%al
+    3f8d:	ff                   	(bad)
+    3f8e:	ff 6f a8             	ljmp   *-0x58(%edi)
+    3f91:	03 00                	add    (%eax),%eax
+    3f93:	00 fa                	add    %bh,%dl
+    3f95:	ff                   	(bad)
+    3f96:	ff 6f 04             	ljmp   *0x4(%edi)
+	...
+
+Disassembly of section .got:
+
+00003fc4 <_GLOBAL_OFFSET_TABLE_>:
+    3fc4:	cc                   	int3
+    3fc5:	3e 00 00             	add    %al,%ds:(%eax)
+	...
+    3fd0:	46                   	inc    %esi
+    3fd1:	10 00                	adc    %al,(%eax)
+    3fd3:	00 56 10             	add    %dl,0x10(%esi)
+    3fd6:	00 00                	add    %al,(%eax)
+    3fd8:	66 10 00             	data16 adc %al,(%eax)
+    3fdb:	00 76 10             	add    %dh,0x10(%esi)
+    3fde:	00 00                	add    %al,(%eax)
+    3fe0:	86 10                	xchg   %dl,(%eax)
+    3fe2:	00 00                	add    %al,(%eax)
+    3fe4:	96                   	xchg   %eax,%esi
+    3fe5:	10 00                	adc    %al,(%eax)
+    3fe7:	00 a6 10 00 00 00    	add    %ah,0x10(%esi)
+	...
+    3ff5:	00 00                	add    %al,(%eax)
+    3ff7:	00 36                	add    %dh,(%esi)
+    3ff9:	12 00                	adc    (%eax),%al
+    3ffb:	00 00                	add    %al,(%eax)
+    3ffd:	00 00                	add    %al,(%eax)
+	...
+
+Disassembly of section .data:
+
+00004000 <__data_start>:
+    4000:	00 00                	add    %al,(%eax)
+	...
+
+00004004 <__dso_handle>:
+    4004:	04 40                	add    $0x40,%al
+	...
+
+00004008 <hashcode>:
+    4008:	ec                   	in     (%dx),%al
+    4009:	09 dd                	or     %ebx,%ebp
+    400b:	21                   	.byte 0x21
+
+Disassembly of section .comment:
+
+00000000 <.comment>:
+   0:	47                   	inc    %edi
+   1:	43                   	inc    %ebx
+   2:	43                   	inc    %ebx
+   3:	3a 20                	cmp    (%eax),%ah
+   5:	28 55 62             	sub    %dl,0x62(%ebp)
+   8:	75 6e                	jne    78 <__abi_tag-0x154>
+   a:	74 75                	je     81 <__abi_tag-0x14b>
+   c:	20 31                	and    %dh,(%ecx)
+   e:	31 2e                	xor    %ebp,(%esi)
+  10:	34 2e                	xor    $0x2e,%al
+  12:	30 2d 31 75 62 75    	xor    %ch,0x75627531
+  18:	6e                   	outsb  %ds:(%esi),(%dx)
+  19:	74 75                	je     90 <__abi_tag-0x13c>
+  1b:	31 7e 32             	xor    %edi,0x32(%esi)
+  1e:	32 2e                	xor    (%esi),%ch
+  20:	30 34 29             	xor    %dh,(%ecx,%ebp,1)
+  23:	20 31                	and    %dh,(%ecx)
+  25:	31 2e                	xor    %ebp,(%esi)
+  27:	34 2e                	xor    $0x2e,%al
+  29:	30 00                	xor    %al,(%eax)

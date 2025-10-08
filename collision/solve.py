@@ -1,10 +1,33 @@
+import argparse
+import sys, os
+sys.path.append(os.environ.get('PWNFAST_PATH'))
 from pwn import *
-import sys
+from pwnfast import *
 
-nums = [0x01010101, 0x01010101, 0x01010101, 0x01010101, 0x1dd905e8]
+_p = argparse.ArgumentParser()
+_p.add_argument('-d', action="store_true")
+_p.add_argument('-r', action="store_true")
+_p.add_argument('-s', action="store_true")
+args = _p.parse_args()
 
-pay = b''
-for n in nums:
-    pay += p32(n)
+#context.terminal = ['tmux', 'splitw', '-v', '-p', '90']
 
-sys.stdout.buffer.write(pay)
+pay = p32(0x21dd09ec - (0x01010101 * 4)) + b'\x01' * 16
+
+PROG = ['./col', pay]
+host, port = 'pwnable.kr', 2222
+
+def start():
+    if args.r:
+        return PwnRemote(PROG, host, port)
+    elif args.s:
+        return PwnSsh(PROG, 'col', host, port, 'guest')
+    else:
+        return PwnLocal(PROG, args.d)
+
+
+### ------------------ EXPLOIT ------------------ ###
+
+r = start()
+
+r.interactive()

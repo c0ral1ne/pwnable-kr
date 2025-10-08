@@ -1,35 +1,37 @@
 import argparse
+import sys, os
+sys.path.append(os.environ.get('PWNFAST_PATH'))
 from pwn import *
+from pwnfast import *
 
 _p = argparse.ArgumentParser()
 _p.add_argument('-d', action="store_true")
 _p.add_argument('-r', action="store_true")
+_p.add_argument('-s', action="store_true")
 args = _p.parse_args()
 
-context.terminal = ['tmux', 'splitw', '-v', '-p', '90']
-
 PROG = './random'
-elf = ELF(PROG)
-libc = elf.libc
-gdb_script = ''
+host, port = 'pwnable.kr', 2222
 
 def start():
     if args.r:
-        _ssh = ssh('random', 'pwnable.kr', 2222, 'guest')
-        return _ssh.process('random')
-    elif args.d:
-        return gdb.debug(PROG, gdb_script)
+        return PwnRemote(PROG, host, port)
+    elif args.s:
+        return PwnSsh(PROG, 'random', host, port, 'guest')
     else:
-        return process(PROG)
+        return PwnLocal(PROG, args.d)
+
 
 ### ------------------ EXPLOIT ------------------ ###
 
 r = start()
 
-rand = 0x6b8b4567
-key = rand ^ 0xdeadbeef
+# rand() needs to be seeded to actually generate random numbers
+_rand = 1804289383
+r.sl(str(_rand ^ 0xcafebabe))
 
-r.sendline(str(key))
+print(r.rl())
+print(r.rl())
 
-r.interactive()
-# Mommy, I thought libc random is unpredictable...
+r.io.close()
+

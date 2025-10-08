@@ -7,8 +7,9 @@ int main(){
 	unsigned int key=0;
 	scanf("%d", &key);
 
-	if( (key ^ random) == 0xdeadbeef ){
+	if( (key ^ random) == 0xcafebabe ){
 		printf("Good!\n");
+		setregid(getegid(), getegid());
 		system("/bin/cat flag");
 		return 0;
 	}

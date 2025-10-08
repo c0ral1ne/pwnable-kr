@@ -22,6 +22,7 @@ int main(int argc, char* argv[]){
 	}
 
 	if(hashcode == check_password( argv[1] )){
+		setregid(getegid(), getegid());
 		system("/bin/cat flag");
 		return 0;
 	}

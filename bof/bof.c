@@ -6,6 +6,7 @@ void func(int key){
 	printf("overflow me : ");
 	gets(overflowme);	// smash me!
 	if(key == 0xcafebabe){
+		setregid(getegid(), getegid());
 		system("/bin/sh");
 	}
 	else{
