@@ -1,4 +1,4 @@
-./cmd1 "export PATH=/usr/bin; vim f*"
+./cmd1 "export PATH=/usr/bin; cat f*"
 # they didn't have cat in /usr/bin
 
-# flag: mommy now I get what PATH environment is for :)
+# flag: PATH_environment?_Now_I_really_g3t_it,_mommy!
