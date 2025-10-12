@@ -39,6 +39,7 @@ int main(int argc, char* argv[]){
 
 	if(!strncmp(pw_buf, pw_buf2, PW_LEN)){
 		printf("Password OK\n");
+		setregid(getegid(), getegid());
 		system("/bin/cat flag\n");
 	}
 	else{

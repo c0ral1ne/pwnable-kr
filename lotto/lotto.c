@@ -45,6 +45,7 @@ void play(){
 
 	// win!
 	if(match == 6){
+		setregid(getegid(), getegid());
 		system("/bin/cat flag");
 	}
 	else{
